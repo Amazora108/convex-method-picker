@@ -158,36 +158,28 @@ RSI 下一靶子：**错序率审计**（`audit_ranking.py`）——Top-1 是否
 契约测试：solve 220 项 + 考官 10 项，全绿（决策书字段完整、缺陷非空带
 定理引用、非凸 D 级永不拒绝、同方法双配方在场、表达式解析器拒绝注入）。
 
-## 8. 执行顺序
+## 8. 快速开始
+> ⚠️ 复现评测分数不需要LLM；仅RSI演化闭环需要`openevolve`包与LLM API密钥。
+
+依赖：`numpy`，可选：`pytest`；演化功能额外需要`openevolve`。
 
 ```bash
 cd project
 python evaluator.py          # 复现 eval-v3：score = 100.0（公开+私有），无需 API
 python audit_ranking.py      # 错序率审计（RSI 下一靶子）
-
 # 一站式入口
 python solve.py --demo                                       # 两个内置示例
 python solve.py "0.5*(x-1)**2 + 1000*(y+2)**2" --x0 "[5,5]"  # 任意表达式
 python solve.py "expr" --json                                # 机器可读
-
 # 契约测试（无需 API）
 python tests/test_solve_contract.py                          # 220 项 PASS
 PYTHONPATH=. python tests/test_evaluator_contract.py         # 10 passed
-
 # 演化（需要 openevolve 包 + LLM_API_KEY）
 openevolve-run initial_program.py evaluator.py --config config.yaml \
   --output runs/probe-001 --iterations 10     # probe
 openevolve-run initial_program.py evaluator.py --config config.yaml \
   --output runs/formal-001 --iterations 30    # formal
 ```
-
-依赖：`numpy`（必需）、`pytest`（可选，仅跑测试）、`openevolve` + `LLM_API_KEY`
-（仅演化）。`config.yaml` 里的 key 用 `${LLM_API_KEY}` 占位，**明文 key 不入库**。
-
-表达式入口内置 ast 白名单安全解析（无属性访问 / 无导入 / ≤8 变量），
-导数数值差分。详细步骤、批判性解读清单、环境要求见
-[`SKILL.md`](SKILL.md)（含 ECNU 端点配置与 `validate_project.py` 的
-退出码陷阱）。
 
 ## 9. 课程交付物
 
@@ -218,7 +210,6 @@ openevolve-run initial_program.py evaluator.py --config config.yaml \
 convex-method-picker/
 ├── SKILL.md                          # skill 入口（frontmatter + 工作流）
 ├── README.md                         # 本文件（v3.1 口径）
-├── .gitignore                        # 屏蔽 __pycache__ / runs / 明文 key
 ├── project/
 │   ├── initial_program.py            # EVOLVE 块 = 六步流水线（唯一可演化）
 │   ├── evaluator.py                  # 求解器/基线/评分/病历（冻结，eval-v2 修复版）
