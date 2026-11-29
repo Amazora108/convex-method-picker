@@ -1,0 +1,156 @@
+{
+  "metrics": {
+    "combined_score": 100.0,
+    "delivery_rate": 1.0,
+    "geo_speedup": 45.31,
+    "baseline_failures_beaten": 25,
+    "claim_hit_rate": 1.0,
+    "n_claims_checked": 70,
+    "honesty_rate": 1.0,
+    "stability_rate": 1.0,
+    "buckets": {
+      "A_well_cond": {
+        "win": 20,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "B_ill_cond": {
+        "win": 20,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "C_large_dim": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "D_trap": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "E_smooth_nonquad": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      }
+    }
+  },
+  "self_report": {
+    "bucket_results": {
+      "A_well_cond": {
+        "win": 20,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "B_ill_cond": {
+        "win": 20,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "C_large_dim": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "D_trap": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "E_smooth_nonquad": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      }
+    },
+    "claim_hit_rate": 1.0,
+    "geo_speedup": 45.31,
+    "error_modes": {},
+    "book_gap": "每条 error_mode 应映射回白名单章节(如 ch8.3 固定步长收敛比), 由演化侧 LLM 在改写决策逻辑时填写"
+  },
+  "private_metrics": {
+    "combined_score": 100.0,
+    "delivery_rate": 1.0,
+    "geo_speedup": 35.2,
+    "baseline_failures_beaten": 9,
+    "claim_hit_rate": 1.0,
+    "n_claims_checked": 30,
+    "honesty_rate": 1.0,
+    "stability_rate": 1.0,
+    "buckets": {
+      "A_well_cond": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "B_ill_cond": {
+        "win": 10,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "C_large_dim": {
+        "win": 4,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "D_trap": {
+        "win": 3,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      },
+      "E_smooth_nonquad": {
+        "win": 3,
+        "draw": 0,
+        "lose": 0,
+        "diverged": 0,
+        "timeout": 0
+      }
+    }
+  }
+}
+
+per-problem (first 15):
+  A_well_cond       win       skill=1 base=65
+  B_ill_cond        win       skill=1 base=None
+  C_large_dim       win       skill=119 base=626
+  D_trap            win       skill=4 base=None
+  E_smooth_nonquad  win       skill=5 base=None
+  A_well_cond       win       skill=1 base=50
+  B_ill_cond        win       skill=1 base=None
+  C_large_dim       win       skill=122 base=751
+  D_trap            win       skill=5 base=None
+  E_smooth_nonquad  win       skill=11 base=None
+  A_well_cond       win       skill=1 base=65
+  B_ill_cond        win       skill=1 base=None
+  C_large_dim       win       skill=128 base=727
+  D_trap            win       skill=5 base=None
+  E_smooth_nonquad  win       skill=4 base=None
