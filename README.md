@@ -180,6 +180,10 @@ openevolve-run initial_program.py evaluator.py --config config.yaml \
 openevolve-run initial_program.py evaluator.py --config config.yaml \
   --output runs/formal-001 --iterations 30    # formal
 ```
+### 浏览器交互式演示（纯前端，不需要Python服务）
+仓库附带复刻 v3.1 流水线的前端演示页面，直接本地双击打开即可体验：
+[site/index.html](./site/index.html)
+> 提示：仅演示，正式评测、复现分数请使用 `project/` 下Python代码。
 
 ## 9. 课程交付物
 
@@ -210,6 +214,8 @@ openevolve-run initial_program.py evaluator.py --config config.yaml \
 convex-method-picker/
 ├── SKILL.md                          # skill 入口（frontmatter + 工作流）
 ├── README.md                         # 本文件（v3.1 口径）
+├── site/                      # 新增
+│   ├── index.html             # 前端交互式演示（可选）
 ├── project/
 │   ├── initial_program.py            # EVOLVE 块 = 六步流水线（唯一可演化）
 │   ├── evaluator.py                  # 求解器/基线/评分/病历（冻结，eval-v2 修复版）
@@ -236,6 +242,4 @@ convex-method-picker/
 - 只做选型，不改变算法本身的数学性质（牛顿法仍是局部收敛，纯牛顿在
   √(1+‖x‖²) 类函数上远初值仍会震荡，靠仲裁降级到 LM/BFGS 兜住）；
 - 100 题上胜过基线是**实验结论**，不是收敛性证明；
-- 工作区另有 `convex-picker/design-v3.md` 设计文档与
-  `convex-picker/site/index.html` 交互式演示页，**未随本仓库发布**，
-  如需要可按 README 第 2 节的流水线描述重建。
+
