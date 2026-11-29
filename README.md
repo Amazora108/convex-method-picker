@@ -4,7 +4,6 @@
 > 为它挑出**最合适的方法、参数和初值**，实跑求解给出可校验的证据，
 > 并让决策逻辑随着每一轮「自我诊断」越变越强。
 
-组员：杨畅扬 10241510423 ｜ 瞿天澄 10241510456
 
 本项目是一个 AI4Math 任务型 skill，框架与
 [`AI4Math-Evolving / admm-adaptive-rho-session`](https://github.com/VeryMath/AI4Math-Evolving/tree/main/skills/openevolve-experiment-workflow/examples/admm-adaptive-rho-session/project)
